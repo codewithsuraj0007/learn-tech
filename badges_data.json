@@ -1,0 +1,14 @@
+[
+    {
+        "name": "LearnTech Intermediate Achiever",
+        "description": "Awarded for completing a Medium difficulty challenge on LearnTech.",
+        "icon_url": "https://img.icons8.com/color/96/medal2.png",
+        "category": "challenge"
+    },
+    {
+        "name": "LearnTech Advanced Master",
+        "description": "Awarded for completing a Hard difficulty challenge on LearnTech.",
+        "icon_url": "https://img.icons8.com/color/96/trophy.png",
+        "category": "challenge"
+    }
+]

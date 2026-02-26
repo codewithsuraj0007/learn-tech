@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88"/>
+      <stop offset="100%" stop-color="#00C46A"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="64" height="64" rx="14" fill="#0A0F14"/>
+  <!-- Border accent -->
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#00FF88" stroke-opacity="0.15" stroke-width="1" fill="none"/>
+  <!-- L -->
+  <path d="M 15 14 L 15 44 L 30 44" stroke="url(#fg)" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- T -->
+  <path d="M 34 14 L 50 14" stroke="url(#fg)" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <path d="M 42 14 L 42 44" stroke="url(#fg)" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <!-- Bracket hints -->
+  <path d="M 8 10 L 5 10 L 5 54 L 8 54" stroke="#00FF88" stroke-opacity="0.25" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 56 10 L 59 10 L 59 54 L 56 54" stroke="#00FF88" stroke-opacity="0.25" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
