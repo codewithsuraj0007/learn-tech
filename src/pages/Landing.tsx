@@ -32,10 +32,10 @@ const features = [
 ];
 
 const courses = [
-    { title: 'Data Structures & Algorithms Mastery', category: 'DSA', duration: '40h', lessons: 120, level: 'Advanced' as const, progress: 65 },
-    { title: 'System Design for Engineers', category: 'Architecture', duration: '25h', lessons: 48, level: 'Advanced' as const },
-    { title: 'Full-Stack Web Development', category: 'Web Dev', duration: '60h', lessons: 200, level: 'Intermediate' as const, progress: 30 },
-    { title: 'JavaScript Fundamentals', category: 'Frontend', duration: '15h', lessons: 60, level: 'Beginner' as const },
+    { id: 'dsa-mastery', title: 'Data Structures & Algorithms Mastery', category: 'DSA', duration: '40h', lessons: 120, level: 'Advanced' as const, progress: 65 },
+    { id: 'system-design', title: 'System Design for Engineers', category: 'Architecture', duration: '25h', lessons: 48, level: 'Advanced' as const },
+    { id: 'fullstack-web', title: 'Full-Stack Web Development', category: 'Web Dev', duration: '60h', lessons: 200, level: 'Intermediate' as const, progress: 30 },
+    { id: 'javascript-fundamentals', title: 'JavaScript Fundamentals', category: 'Frontend', duration: '15h', lessons: 60, level: 'Beginner' as const },
 ];
 
 const topRankers = [
